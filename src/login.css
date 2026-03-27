@@ -1,0 +1,87 @@
+.container {
+  height: 100vh;
+  background: #e6e4dd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #f7f6f3;
+  padding: 40px 30px;
+  width: 350px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  background: #5b5f3a;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 24px;
+  color: white;
+}
+
+h2 {
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  border: 2px solid #5b5f3a;
+  border-radius: 10px;
+  padding: 8px;
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+  background: transparent;
+}
+
+.icon {
+  margin-right: 8px;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #5b5f3a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #4a4e30;
+}
+
+.signup {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.signup a {
+  color: #5b5f3a;
+  text-decoration: none;
+  font-weight: 500;
+}

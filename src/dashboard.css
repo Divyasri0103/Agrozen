@@ -1,0 +1,171 @@
+.dashboard {
+  display: flex;
+  font-family: "Segoe UI", sans-serif;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 230px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  background: #0f2e1d;
+  color: white;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  margin-bottom: 20px;
+}
+
+/* Start Button */
+.start-btn {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #2e5b40;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* Old Work */
+.old-work .title {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.empty {
+  font-size: 12px;
+  opacity: 0.4;
+}
+
+/* Bottom Section */
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* User */
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  background: #2e5b40;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+/* Logout Button */
+.logout-btn {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #5b5f3a;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.logout-btn:hover {
+  background: #4a4e30;
+}
+
+/* Main Content */
+.main {
+  margin-left: 230px;
+  width: calc(100% - 230px);
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  background: #eef3ef;
+}
+
+/* Top Bar */
+.topbar {
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.tag {
+  background: #dbeafe;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.green {
+  background: #d1fae5;
+}
+
+/* Scrollable Content */
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 30px 0 80px;
+  text-align: center;
+}
+
+.content h1 {
+  margin-bottom: 5px;
+}
+
+.content p {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* ✅ Chatbox */
+.chatbox {
+  position: fixed;
+  bottom: 0;
+  left: 330px;
+  width: calc(100% - 230px);
+
+  background: #eef3ef;
+  padding: 12px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ✅ Input Wrapper (prevents overflow) */
+.chatbox input {
+  max-width: 600px;  /* 👈 FIXED WIDTH */
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+/* Buttons */
+.chatbox button {
+  margin-left: 10px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #5b5f3a;
+  color: white;
+}

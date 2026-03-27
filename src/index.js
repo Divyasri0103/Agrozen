@@ -1,14 +1,24 @@
-import React from 'react';
+
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
+//import App from './App';
 import reportWebVitals from './reportWebVitals';
-
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import JoinUs from './joinus';
+import Login from './login';
+import Dashboard from './dashboard';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
+  <BrowserRouter>
+
+ 
+ <Routes>
+  <Route path="joinus" element={<JoinUs />} />
+  <Route path="/" element={<Login/>}/>
+  <Route path="dashboard" element={<Dashboard/>}/>
+ </Routes>
+ 
+</BrowserRouter>
 );
 
 // If you want to start measuring performance in your app, pass a function
